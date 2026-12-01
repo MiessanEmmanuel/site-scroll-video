@@ -5,7 +5,10 @@ Un skill pour Claude Code qui construit une landing page « motion design » pil
 Méthode : scénario → maquette à emplacements vides → image clé → images de début et de fin → vidéo générée entre les deux → découpage image par image → canvas scrubé au scroll (GSAP + ScrollTrigger + Lenis) → vérification.
 
 ## Installation
-Copier le dossier `site-scroll-video/` dans `~/.claude/skills/` (ou dans `.claude/skills/` d'un projet). Puis demander à Claude « fais-moi une landing page avec vidéo au scroll » ou taper `/site-scroll-video`.
+```bash
+git clone https://github.com/MiessanEmmanuel/site-scroll-video.git ~/.claude/skills/site-scroll-video
+```
+Ou copier le dossier `site-scroll-video/` dans `~/.claude/skills/` (ou dans `.claude/skills/` d'un projet). Puis demander à Claude « fais-moi une landing page avec vidéo au scroll » ou taper `/site-scroll-video`.
 
 ## Prérequis
 - **Génération d'images et de vidéos** : le skill est écrit pour le connecteur MCP **Higgsfield** (modèles `gpt_image_2_6`, `nano_banana_2_1`, `kling3_0`…). Les crédits sont payants : le skill annonce toujours le prix et attend ton accord avant chaque génération. Les prix notés datent de novembre 2026, à revérifier.
